@@ -25,7 +25,7 @@
 ### 5. Clicar no botão "Ativar";
 ![image](https://user-images.githubusercontent.com/36970819/173259153-be62cb4f-6753-43e6-bedd-e56790c9bb08.png)
 
-### 6. No Subscription, acrescente o tempo em minutos ou segundos para cada subscriber doado;
+### 6. No Subscription, defina o tempo em minutos ou segundos para cada sub recebido;
 ### 7. Bits e Donates os mesmos passos do item 6;
 ### 8. Tempo máximo da live em horas, caso queira ativar;
 ### 9. Só "começar" o Subathon e boa live.
