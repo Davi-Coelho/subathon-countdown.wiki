@@ -2,7 +2,7 @@
 ### 1. Abra o prompt de comando do Windows como Administrador.
 ![image](https://user-images.githubusercontent.com/36970819/173258289-36d20fd7-68c0-4840-ae49-cf4560c4df49.png)
 
-### 2. Execute o comando: CheckNetIsolation.exe LoopbackExempt -a -n="Microsoft.Win32WebViewHost_cw5n1h2txyewy"
+### 2. Execute o comando: `CheckNetIsolation.exe LoopbackExempt -a -n="Microsoft.Win32WebViewHost_cw5n1h2txyewy"`
 ![image](https://user-images.githubusercontent.com/36970819/173258361-95e1f4fa-abca-4834-b0f5-b79130d783f3.png)
 
 ### 3. Baixe a versão Evergreen Standalone Installer x64 no link e instale-a: https://developer.microsoft.com/en-us/microsoft-edge/webview2/#download-section.
