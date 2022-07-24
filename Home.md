@@ -13,7 +13,7 @@
 # Passo a passo programa Subathon:
 ### 1. Extraia todos os arquivos em uma pasta;
 ### 2. Execute o programa "subathon-countdown-win_x64.exe";
-### 3. Acesse o site [https://streamlabs.com/dashboard#/settings/api-settings](url) , clique em API Tokens e copie o Your Socket API Token / Seu Token de API Socket no campo Streamlabs Socket;
+### 3. Acesse o site https://streamlabs.com/dashboard#/settings/api-settings , clique em API Tokens e copie o Your Socket API Token / Seu Token de API Socket no campo Streamlabs Socket;
 ![image](https://user-images.githubusercontent.com/36970819/173259084-b511fa58-a08d-4dd8-9059-f38248fbeed5.png)
 ![image](https://user-images.githubusercontent.com/36970819/173259037-85ea325d-a1c0-4733-b988-5e3fa4a238de.png)
 
